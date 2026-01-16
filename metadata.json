@@ -1,0 +1,7 @@
+{
+  "name": "Copy of CallCompliance Pro",
+  "description": "An enterprise-grade call recording analysis platform. Upload recordings, define compliance rules, and get instant AI-powered auditing with justifications and CSV exports.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
